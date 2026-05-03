@@ -13,6 +13,9 @@ This project visualizes planetary motion, scaling, and spatial relationships in 
 - Three.js
 - Vite
 - JavaScript (ES6)
+## Notes
+Some large asset files (such as high-resolution textures and .glb models for certain celestial bodies) are not included in this repository due to size constraints.
+These assets primarily affect visual quality (e.g., detailed textures for the Sun and Saturn), but the core simulation and functionality remain fully operational.
 
 ## Getting Started
 
@@ -23,7 +26,5 @@ This project visualizes planetary motion, scaling, and spatial relationships in 
 ```bash
 npm install
 npm run dev
-####IMPORTANT:
-there are some missing/corrupted files:
-external texture files for sun and planets
-high resolution .glb models for saturn and sun
+
+
